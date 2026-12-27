@@ -1,21 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://portfolio-production-1f23.up.railway.app/</loc>
+    <loc>https://jesus1942.github.io/portfolio/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://portfolio-production-1f23.up.railway.app/servicios</loc>
+    <loc>https://jesus1942.github.io/portfolio/servicios.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://portfolio-production-1f23.up.railway.app/despiece-calentador.html</loc>
+    <loc>https://jesus1942.github.io/portfolio/despiece-calentador.html</loc>
     <lastmod>2026-11-11</lastmod>
   </url>
   <url>
-    <loc>https://portfolio-production-1f23.up.railway.app/campus-ena.html</loc>
+    <loc>https://jesus1942.github.io/portfolio/campus-ena.html</loc>
     <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://jesus1942.github.io/portfolio/cv.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
